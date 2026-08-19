@@ -81,3 +81,17 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Pramod Jogdand**
 - GitHub: [Prem2868](https://github.com/Prem2868)
 - Organization: PremLabs-Security
+
+## 🔬 Evaluation scope and limitations
+
+This project is an open-source research prototype for prompt-risk screening. Its detections are heuristic and should be treated as triage signals, not as a complete security verdict. Results can include false positives and false negatives depending on the prompt language, model behavior, policy, and scanner rules. Do not use a single score as proof that an LLM application is secure.
+
+For meaningful evaluation, maintain a versioned test set containing benign prompts, known injection patterns, jailbreak attempts, multilingual cases, and application-specific policies. Report precision, recall, false-positive rate, and the test-set version alongside any benchmark. Do not include confidential prompts, credentials, customer data, or proprietary system instructions in public examples.
+
+## 📄 Report status
+
+The report-generation section and screenshot examples are intentionally marked as work in progress until reproducible sample outputs and evaluation evidence are added. Contributions that add sanitized fixtures, tests, sample HTML/JSON reports, and documented limitations are especially welcome.
+
+## ⚠️ Safe use
+
+Use this scanner only with prompts and applications that you own or are authorized to assess. It is designed for defensive testing and security review; it does not provide a guarantee of model safety and should be combined with access control, input handling, output validation, logging, and human review.
