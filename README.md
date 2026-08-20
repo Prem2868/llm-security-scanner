@@ -27,7 +27,7 @@ To get started with the LLM Security Scanner, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Prem2868/llm-security-scanner.git
+   git clone https://github.com/PremLabs-Security/llm-security-scanner.git
    cd llm-security-scanner
    ```
 
@@ -62,11 +62,11 @@ python main.py batch-scan prompts.txt
 
 ### Generating Reports
 
-(Details on report generation will be added here.)
+The current implementation exposes report-generation methods through `scanner.report_generator.ReportGenerator`. The HTML and JSON outputs are intentionally minimal research-prototype formats; inspect and validate generated reports before using them in a workflow.
 
 ## Screenshots
 
-(Screenshots demonstrating the CLI tool and report output will be added here.)
+Visual examples are not included yet. Contributions should add sanitized screenshots or sample outputs only when they can be reproduced from the current code and contain no confidential prompts, credentials, or internal system details.
 
 ## Contributing
 
